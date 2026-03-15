@@ -21,3 +21,4 @@ model.fit(X,y)
 joblib.dump(model,"saved_model/linear_model.pkl")
 
 print("Model trained and saved successfully")
+#
